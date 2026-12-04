@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- camera top bump -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42,36h14l3,5h-20z" />
+    <!-- camera body -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M32,41h44a4,4 0,0 1,4 4v26a4,4 0,0 1,-4 4h-44a4,4 0,0 1,-4 -4v-26a4,4 0,0 1,4 -4z" />
+    <!-- lens -->
+    <path android:fillColor="#0F2027" android:pathData="M54,58m-13,0a13,13 0,1 0,26 0a13,13 0,1 0,-26 0z" />
+    <path android:fillColor="#19D3B5" android:pathData="M54,58m-8,0a8,8 0,1 0,16 0a8,8 0,1 0,-16 0z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M51,55m-2.5,0a2.5,2.5 0,1 0,5 0a2.5,2.5 0,1 0,-5 0z" />
+    <!-- location pin badge -->
+    <path android:fillColor="#FF7A45" android:strokeColor="#0F2027" android:strokeWidth="2.5"
+        android:pathData="M75,27c-5,0 -9,4 -9,9c0,6.8 9,16 9,16s9,-9.2 9,-16C84,31 80,27 75,27z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M75,36m-3.2,0a3.2,3.2 0,1 0,6.4 0a3.2,3.2 0,1 0,-6.4 0z" />
+</vector>

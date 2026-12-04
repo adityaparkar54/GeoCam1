@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg">#0B0F14</color>
+    <color name="panel">#B0121821</color>
+    <color name="accent">#19D3B5</color>
+    <color name="accent_dark">#0E7C86</color>
+    <color name="pin">#FF7A45</color>
+</resources>

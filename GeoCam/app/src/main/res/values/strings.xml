@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GeoCam</string>
+    <string name="about_title">GeoCam</string>
+    <string name="about_body">Geo-tag camera\nVersion 1.0\n\nDeveloper: Aditya Parkar\nAditya.parkar.54@gmail.com\n\nLocation source order:\n1. Internet address lookup (when online)\n2. Device GPS / network location\n3. Serving mobile tower ID (offline)\n\nPhotos are saved in Pictures/GeoCam with GPS EXIF data.</string>
+</resources>
